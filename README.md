@@ -19,7 +19,7 @@ Open to **AI / ML engineering roles**: computer vision, LLM applications and app
 <table>
   <tr>
     <td width="50%"><a href="https://github.com/aryaman-dobhal1/DeepScan"><img src="assets/deepscan.svg" width="100%" alt="DeepScan: AI-generated face detection in the browser"></a></td>
-    <td width="50%"><a href="https://github.com/aryaman-dobhal1/rag-agent-v1"><img src="assets/northstar.svg" width="100%" alt="Northstar: retrieval-augmented generation with citations"></a></td>
+    <td width="50%"><a href="https://github.com/aryaman-dobhal1/northstar"><img src="assets/northstar.svg" width="100%" alt="Northstar: retrieval-augmented generation with citations"></a></td>
   </tr>
   <tr>
     <td><code>ViT · ONNX · WebGPU · Transformers.js · three.js · React</code><br>Photos, video and live webcam, checked by a Vision Transformer that runs entirely in the browser. Occlusion maps show which parts of the picture decided the answer. <a href="https://deep-scan-ten.vercel.app">Live demo →</a></td>
