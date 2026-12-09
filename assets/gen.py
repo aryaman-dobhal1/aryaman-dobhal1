@@ -164,7 +164,7 @@ header()
 card("votevault", "Vote-Vault", "Computer vision · identity",
      "Online voting where each voter signs in with", "their face, so every person votes once.", "#7aa2ff", m_vault)
 card("deepscan", "DeepScan", "Computer vision · deepfake detection",
-     "Spots manipulated images, video and live webcam feeds,", "then shows where the model looked with Grad-CAM.", "#ff4d6d", m_scan)
+     "Checks photos, video and live webcam for AI-made faces,", "then shows which parts of the picture decided it.", "#ff4d6d", m_scan)
 card("northstar", "Northstar", "LLM · retrieval-augmented generation",
      "Answers only from your documents, with the page", "each answer came from. Refuses when it can't.", "#ffb547", m_north)
 card("luna", "Luna", "AI agent · local LLM",
